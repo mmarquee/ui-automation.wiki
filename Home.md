@@ -18,7 +18,6 @@ logger.info(tab.name());
 AutomationDataGrid grid = tab.getDataGrid(0);
 logger.info(grid.name());
 
-// 3. Get some data
 AutomationDataGridCell cell = grid.getItem(0,0);
 logger.info(cell.name());
 logger.info(cell.value());
