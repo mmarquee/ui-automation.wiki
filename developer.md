@@ -95,30 +95,28 @@ In order to click the 'OK' button associated with a given window, it can be foun
 
 The controls that have been implemented reflect the requirements for automating the applications that we are testing ourselves, so some controls have not been implemented, or only partially. The currently supported controls are ...
 
-* Button
-* CheckBox
-* ComboBox
-* EditBox
-* RadioButton
-* ToggleButton
-* StatusBar
-* DataGrid
-* PageControl
-* Tab
-* TextBox
-* TreeView 
-* Menus
-* SplitButton
-* Ribbon
-* Hyperlink
-* Panel
-* Toolbar 
-* ProgressBar
-* MaskedEdit 
-* Custom
-* Spinner
+* [Button](button)
+* [Grids](grids)
+* [Ribbon](ribbon)
+* [MaskEdit](maskedit)
+* [Menus](menus)
+* [Editbox](editbox)
+* [CheckBox](checkbox)
+* [ComboBox](combobox)
+* [RadioButton](radiobutton)
+* [StatusBar](statusbar)
+* [Tab](tab)
+* [TextBox](textbox)
+* [TreeView](treeview) 
+* [SplitButton](splitbutton)
+* [Hyperlink](hyperlink)
+* [Panel](panel)
+* [Toolbar](toolbar)
+* [ProgressBar](progressbar)
 * [Custom](custom)
 * [Calendar](calendar)
+* [Document](document)
+* [Slider](slider)
 
 ## Caching
 [Caching](https://github.com/mmarquee/ui-automation/wiki/caching)
