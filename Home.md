@@ -6,6 +6,7 @@ Welcome to the ui-automation wiki!
 * [Ribbon](ribbon)
 * [MaskEdit](maskedit)
 * [Menus](menus)
+* [Editbox](editbox)
 
 ## Real World Examples
 * [Excel](excel)
