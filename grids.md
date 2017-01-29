@@ -20,4 +20,4 @@ The [DelphiUIAutomation](https://github.com/markhumphreysjhc/DelphiUIAutomation)
 This specifically looks controls with a control name of "TAutomationStringGrid", which is the name of the Delphi control introduced in the above project.
 
 ## Further Examples
-*[Excel](Excel)
+* [Excel](Excel)
