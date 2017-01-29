@@ -1,5 +1,7 @@
 Word has a nice control hierarchy, and uses 'Pages' which are Custom controls.
 
+![UISpy for Word](https://github.com/mmarquee/ui-automation/blob/gh-pages/word.png)
+
 ```java
 AutomationWindow window = application.getWindow("Document1 - Word");
 logger.info(window.name());
