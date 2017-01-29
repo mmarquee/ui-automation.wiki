@@ -10,3 +10,9 @@ Welcome to the ui-automation wiki!
 ## Real World Examples
 * [Excel](excel)
 * [Word](word)
+
+## Caching
+* [Caching](caching)
+
+## Event Handling
+* [Events](events)
