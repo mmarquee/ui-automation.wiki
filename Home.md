@@ -5,7 +5,7 @@ Welcome to the ui-automation wiki!
 
 Assuming that the application has already been started, the following code shows how to get data out of cells. 
 
-```            
+```java            
 AutomationWindow window = application.getWindow("Book1 - Excel");
 logger.info(window.name());
 
@@ -30,7 +30,7 @@ NOTE: The call to getPanelByClassName is only available post release 0.3.10
 
 Word has a nice control hierarchy, and uses 'Pages' which are Custom controls.
 
-'''java
+```java
 AutomationWindow window = application.getWindow("Document1 - Word");
 logger.info(window.name());
 
@@ -51,4 +51,4 @@ logger.info(edit.name());
 
 String text = edit.getText();
 logger.info("Text = " + text.substring(0,10));
-'''
+```
