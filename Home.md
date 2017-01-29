@@ -16,3 +16,6 @@ Welcome to the ui-automation wiki!
 
 ## Event Handling
 * [Events](events)
+
+# Other languages
+* [Scala](scala)
