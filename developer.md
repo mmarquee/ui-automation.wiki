@@ -51,18 +51,18 @@ The snippet below will check whether Project1.exe is running, attaching to it if
 
 ### Getting hold of a window
 
-To get a 'desktop' window (i.e. one that appears in the Windows tasks bar), then the TAutomationDesktop class provides a class function that returns a TAutomationWindow object.
+To get a 'desktop' window (i.e. one that appears in the Windows tasks bar), then the AutomationDesktop class provides a class function that returns a AutomationWindow object.
 
 ```java
   AutomationWindow window = automation.getDesktopWindow("Form1");
   window.focus();
 ```
 
-This will find (it is there) a window that has the given title, and set focus to it. This window is independent of the overalll application, and might not even be associated with the same application that is being automated.
+This will find (if it is there) a window that has the given title, and set focus to it. This window is independent of the overall application, and might not even be associated with the same application that is being automated.
 
 ### Finding a control
 
-Each control contained in a window can be identified by the index of that control, sometimes (this depends on the control type) by the text associated with it, OR by the Automation Id. For example, in order to get the textbox associated with the connection window (and assuming that it is the 1st Edit box on the window), the following code will find the editbox, and change the text to be USER1.
+Each control contained in a container (such as a window or panel) can be identified by the index of that control, sometimes (this depends on the control type), by the text associated with it, OR by the Automation Id. For example, in order to get the textbox associated with the connection window (and assuming that it is the 1st Edit box on the window), the following code will find the editbox, and change the text to be USER1.
 
 ```java
   AutomationEditBox user = window.getEditBox(0);
@@ -71,7 +71,7 @@ Each control contained in a window can be identified by the index of that contro
 
 ### Invoking actions on controls
 
-In order to click the 'OK' button associated with the connection window, it can be found by the text associated with the button, the following code will find the button, and call the click event.
+In order to click the 'OK' button associated with a given window, it can be found by the text associated with the button, the following examples will all find the same button, and call the click event for it.
 
 ```java
   // Get button by index
@@ -87,7 +87,7 @@ In order to click the 'OK' button associated with the connection window, it can 
 
 ```java
   // Get button by automation id
-  AutomationButton button1 = window.getButtonByAutomationId("OK");
+  AutomationButton button1 = window.getButtonByAutomationId("btnOK");
   button1.click();
 ```
 
@@ -116,6 +116,9 @@ The controls that have been implemented reflect the requirements for automating 
 * ProgressBar
 * MaskedEdit 
 * Custom
+* Spinner
+* [Custom](custom)
+* [Calendar](calendar)
 
 ## Caching
 [Caching](https://github.com/mmarquee/ui-automation/wiki/caching)
