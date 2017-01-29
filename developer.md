@@ -118,8 +118,7 @@ The controls that have been implemented reflect the requirements for automating 
 * Custom
 
 ## Caching
-
-[See wiki](https://github.com/mmarquee/ui-automation/wiki/caching)
+[Caching](https://github.com/mmarquee/ui-automation/wiki/caching)
 
 ## Event Handling
-[See wiki](https://github.com/mmarquee/ui-automation/wiki/events)
+[Events](https://github.com/mmarquee/ui-automation/wiki/events)
