@@ -1,0 +1,2 @@
+## A bit of history
+The code here is used to test applications written in Delphi (specifically Delphi XE5 and 10.1), there are assumptions about the names of classes that have been created, in order to provide automation interfaces that are not part of the standard Delphi controls.
