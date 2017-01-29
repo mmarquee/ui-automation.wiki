@@ -1,7 +1,7 @@
 Welcome to the ui-automation wiki!
 
 ## Basic Controls
-* [Button](buttons)
+* [Button](button)
 * [Grids](grids)
 * [Ribbon](ribbon)
 * [MaskEdit](maskedit)
