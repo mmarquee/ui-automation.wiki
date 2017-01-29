@@ -27,6 +27,8 @@ Welcome to the ui-automation wiki!
 ## Real World Examples
 * [Excel](excel)
 * [Word](word)
+* [Chrome](chrome)
+* [Swing](swing)
 
 ## Caching
 * [Caching](caching)
