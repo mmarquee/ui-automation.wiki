@@ -25,9 +25,11 @@ Welcome to the ui-automation wiki!
 * [Slider](slider)
 
 ## Real World Examples
+### These applications have examples in the demo directory
 * [Excel](excel)
 * [Word](word)
 * [Powerpoint](powerpoint)
+### These do not (yet)
 * [Chrome](chrome)
 * [Swing](swing)
 
