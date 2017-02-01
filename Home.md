@@ -27,6 +27,7 @@ Welcome to the ui-automation wiki!
 ## Real World Examples
 * [Excel](excel)
 * [Word](word)
+* [Powerpoint](powerpoint)
 * [Chrome](chrome)
 * [Swing](swing)
 
